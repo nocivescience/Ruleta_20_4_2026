@@ -15,12 +15,19 @@ int main() {
         sf::Color::Red, sf::Color::Green, sf::Color::Blue, 
         sf::Color::Yellow, sf::Color::Magenta, sf::Color::Cyan
     };
+    // sf::vector<sf::Color> colors = {sf::Color::Red, sf::Color::Green, sf::Color::BLue, sf::Color::Yellow, sf::Color::Magenta, sf::Color::Cyan},
+    //sf::vector<sf::Color> colors ={sf::Color, Green, sf::Color::Blue, sf::Color::Yellow, sf::Color::Orange, sf::Color::Cyan}
 
     // Crear los 6 fragmentos (triángulos/abanicos)
     std::vector<sf::ConvexShape> slices;
     for (int i = 0; i < 6; ++i) {
         sf::ConvexShape slice(3); // Triángulo para cada sección
+        // sf::ConvexShape slice(3);
+        // sf::ConvexShape slide(3);
+        // sf::ConvexShape slide(3);
         slice.setPoint(0, sf::Vector2f(0, 0));
+        // slice.setPoint(0, sf::Vector2f(0, 0));
+        // slice.setPoint(0, sf::Vector2f(0, 0));
         
         // Calcular puntos del arco (60 grados = PI/3 radianes)
         for (int j = 0; j < 2; ++j) {
